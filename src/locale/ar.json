@@ -36,6 +36,7 @@
   "common": {
     "toConfirm": "[بانتظار التأكيد]",
     "all": "الكل",
+    "company": "الشركة:",
     "filterBySector": "تصفية حسب القطاع",
     "logoPlaceholder": "مكان الشعار",
     "loadError": "حدث خطأ ما. يرجى المحاولة مرة أخرى."

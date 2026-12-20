@@ -36,6 +36,7 @@
   "common": {
     "toConfirm": "[To Confirm]",
     "all": "All",
+    "company": "Company:",
     "filterBySector": "Filter by sector",
     "logoPlaceholder": "Logo placeholder",
     "loadError": "Something went wrong. Please try again."
