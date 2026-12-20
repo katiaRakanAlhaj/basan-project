@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import Container from "../ui/Container";
 import Button from "../ui/Button";
 import LangLink from "../ui/LangLink";
@@ -5,6 +6,7 @@ import Logo from "./Logo";
 import { navData } from "./data/layoutData";
 
 const Navbar = () => {
+  const { t } = useTranslation();
   const { links, cta } = navData;
 
   return (
@@ -23,13 +25,13 @@ const Navbar = () => {
                   }`
                 }
               >
-                {link.label}
+                {t(link.labelKey)}
               </LangLink>
             </li>
           ))}
         </ul>
         <Button to={cta.to} size="sm">
-          {cta.label}
+          {t(cta.labelKey)}
         </Button>
       </Container>
     </nav>

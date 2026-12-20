@@ -5,6 +5,9 @@
  * from the home endpoint. When the API is ready, only
  * `features/api/fecthHome.js` changes; the components stay the same.
  *
+ * Buttons and links are NOT here: they are fixed in the components
+ * and translated in locale/en.json + locale/ar.json.
+ *
  * Conventions:
  *  - `to`    → internal route WITHOUT the language prefix ("" = home).
  *              The /en or /ar prefix is added automatically.
@@ -21,10 +24,6 @@ export const homeData = {
     image: null, // image URL from backend, e.g. "https://.../riyadh.jpg"
     imageAlt: "Riyadh skyline",
     imageCaption: ["Enter", "Register", "Establish", "Grow", "Expand"],
-    buttons: [
-      { id: 1, label: "Start Your Saudi Journey", to: "market-entry", variant: "primary" },
-      { id: 2, label: "Explore Our Companies", to: "our-companies", variant: "outline" },
-    ],
   },
 
   partnerBanner: {
@@ -42,7 +41,6 @@ export const homeData = {
         title: "Enable",
         description:
           "We register, establish and launch international companies in Saudi Arabia, from company formation and licensing to a fully operating local presence.",
-        link: { label: "Market Entry Services", to: "market-entry" },
       },
       {
         id: 2,
@@ -50,7 +48,6 @@ export const homeData = {
         title: "Grow",
         description:
           "We open doors to clients, partners and opportunities, and we drive business development so our partners grow and expand across the Kingdom.",
-        link: { label: "How We Grow Your Business", to: "market-entry" },
       },
       {
         id: 3,
@@ -58,7 +55,6 @@ export const homeData = {
         title: "Invest",
         description:
           "We hold equity stakes in seven companies across technology, energy, real estate, construction, HR technology, fintech and education, and we invest alongside the partners we believe in.",
-        link: { label: "Our Companies", to: "our-companies" },
       },
     ],
   },
@@ -76,7 +72,6 @@ export const homeData = {
       { id: 4, number: "04", title: "Grow", description: "Business development, clients and partnerships" },
       { id: 5, number: "05", title: "Expand", description: "Scale across the Kingdom, with capital where it fits", highlighted: true },
     ],
-    link: { label: "See the Full Pathway", to: "market-entry" },
   },
 
   legalPartner: {
@@ -84,12 +79,10 @@ export const homeData = {
       logo: null,
       logoLabel: "Firm Logo",
       name: "Majed Alshamlany Law Firm",
-      link: { label: "Meet Our Legal Partner", to: "legal-partner" },
     },
     title: "Legal Certainty, Built In",
     description:
       "Basan Group and its founder work in partnership with Majed Alshamlany Law Firm, which handles all legal work for Basan and for the companies we bring to the Kingdom. Company formation, contracts, licensing, labour and residency matters, and intellectual property are all managed by one trusted legal partner, coordinated through one point of contact.",
-    button: { label: "Meet Our Legal Partner", to: "legal-partner" },
   },
 
   companies: {
@@ -104,7 +97,6 @@ export const homeData = {
       { id: 6, name: "Perle", sector: "HR Technology & AI", to: "our-companies" },
       { id: 7, name: "Tafawaq", sector: "Education Technology", to: "our-companies" },
     ],
-    viewAll: { title: "View All Companies", label: "Our Companies", to: "our-companies" },
     sectorsTitle: "Sectors We Invest In",
     sectors: [
       { id: 1, name: "Fintech" },
@@ -128,6 +120,5 @@ export const homeData = {
   cta: {
     title: "Bringing Your Business to Saudi Arabia?",
     description: "Tell us what you do and where you want to grow. We will map out your path into the Kingdom.",
-    button: { label: "Talk to Our Team", to: "contact" },
   },
 };

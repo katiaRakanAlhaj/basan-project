@@ -1,23 +1,27 @@
 /**
- * Shared layout content (navbar, footer, cookie banner).
- * Same shape the backend should return later.
+ * Shared layout content (navbar, footer).
+ * Footer content: same shape the backend should return later.
  * `to` = route without language prefix; `href: null` = link not confirmed yet.
  */
 
 export const brand = { primary: "Basan", secondary: "Group" };
 
+/**
+ * Navbar links: fixed in the frontend (NOT from the backend).
+ * `labelKey` is a key in locale/en.json and locale/ar.json.
+ */
 export const navData = {
   links: [
-    { id: 1, label: "Home", to: "" },
-    { id: 2, label: "Market Entry", to: "market-entry" },
-    { id: 3, label: "Legal Partner", to: "legal-partner" },
-    { id: 4, label: "Our Companies", to: "our-companies" },
-    { id: 5, label: "Sectors", to: "sectors" },
-    { id: 6, label: "About", to: "about" },
-    { id: 7, label: "Insights", to: "insights" },
-    { id: 8, label: "Contact", to: "contact" },
+    { id: 1, labelKey: "nav.home", to: "" },
+    { id: 2, labelKey: "nav.marketEntry", to: "market-entry" },
+    { id: 3, labelKey: "nav.legalPartner", to: "legal-partner" },
+    { id: 4, labelKey: "nav.ourCompanies", to: "our-companies" },
+    { id: 5, labelKey: "nav.sectors", to: "sectors" },
+    { id: 6, labelKey: "nav.about", to: "about" },
+    { id: 7, labelKey: "nav.insights", to: "insights" },
+    { id: 8, labelKey: "nav.contact", to: "contact" },
   ],
-  cta: { label: "Enter the Saudi Market", to: "market-entry" },
+  cta: { labelKey: "buttons.enterSaudiMarket", to: "market-entry" },
 };
 
 export const footerData = {
@@ -74,10 +78,4 @@ export const footerData = {
     { code: "en", label: "English" },
     { code: "ar", label: "العربية" },
   ],
-};
-
-export const cookieData = {
-  text: "We use cookies to improve your experience on our website. By continuing, you agree to our use of cookies.",
-  learnMore: { label: "Learn More", to: "about" },
-  accept: "Accept",
 };

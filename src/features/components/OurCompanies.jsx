@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import Container from "../../components/ui/Container";
 import LangLink from "../../components/ui/LangLink";
 
@@ -13,16 +14,21 @@ const CompanyCard = ({ name, sector, to }) => (
   </LangLink>
 );
 
-const ViewAllCard = ({ title, label, to }) => (
-  <LangLink to={to} className="rounded-xl bg-teal p-5 text-white transition-colors hover:bg-teal-dark">
-    <h3 className="font-serif text-[1.65rem] leading-[1.25]">{title}</h3>
-    <p className="mt-2 text-[0.72rem] font-semibold uppercase tracking-[0.18em]">{label}</p>
-  </LangLink>
-);
+// "View All" card is fixed in the frontend (not from the backend).
+const ViewAllCard = () => {
+  const { t } = useTranslation();
+
+  return (
+    <LangLink to="our-companies" className="rounded-xl bg-teal p-5 text-white transition-colors hover:bg-teal-dark">
+      <h3 className="font-serif text-[1.65rem] leading-[1.25]">{t("buttons.viewAllCompanies")}</h3>
+      <p className="mt-2 text-[0.72rem] font-semibold uppercase tracking-[0.18em]">{t("buttons.ourCompanies")}</p>
+    </LangLink>
+  );
+};
 
 const OurCompanies = ({ data }) => {
   if (!data) return null;
-  const { title, subtitle, items = [], viewAll, sectorsTitle, sectors = [] } = data;
+  const { title, subtitle, items = [], sectorsTitle, sectors = [] } = data;
 
   return (
     <section className="bg-surface py-16 lg:py-24">
@@ -34,7 +40,7 @@ const OurCompanies = ({ data }) => {
           {items.map((company) => (
             <CompanyCard key={company.id} {...company} />
           ))}
-          {viewAll && <ViewAllCard {...viewAll} />}
+          <ViewAllCard />
         </div>
 
         {sectors.length > 0 && (

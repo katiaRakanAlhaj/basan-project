@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import Container from "../../components/ui/Container";
 import ArrowLink from "../../components/ui/ArrowLink";
 
@@ -19,8 +20,9 @@ const Step = ({ number, title, description, highlighted, isLast }) => (
 );
 
 const ExpandMarket = ({ data }) => {
+  const { t } = useTranslation();
   if (!data) return null;
-  const { title, paragraphs = [], steps = [], link } = data;
+  const { title, paragraphs = [], steps = [] } = data;
 
   return (
     <section className="bg-surface py-16 lg:py-24">
@@ -42,11 +44,9 @@ const ExpandMarket = ({ data }) => {
           ))}
         </ol>
 
-        {link && (
-          <div className="mt-10">
-            <ArrowLink to={link.to}>{link.label}</ArrowLink>
-          </div>
-        )}
+        <div className="mt-10">
+          <ArrowLink to="market-entry">{t("buttons.seeFullPathway")}</ArrowLink>
+        </div>
       </Container>
     </section>
   );

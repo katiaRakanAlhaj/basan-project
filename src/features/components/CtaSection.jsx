@@ -1,9 +1,16 @@
+import { useTranslation } from "react-i18next";
 import Container from "../../components/ui/Container";
 import Button from "../../components/ui/Button";
 
-const CtaSection = ({ data }) => {
+/**
+ * Dark call-to-action block, used on several pages.
+ * `data`   → title + description (from the backend)
+ * `button` → { labelKey, to } fixed by each page in the frontend
+ */
+const CtaSection = ({ data, button }) => {
+  const { t } = useTranslation();
   if (!data) return null;
-  const { title, description, button } = data;
+  const { title, description } = data;
 
   return (
     <section className="bg-navy py-16 text-white">
@@ -14,7 +21,7 @@ const CtaSection = ({ data }) => {
         </div>
         {button && (
           <Button to={button.to} variant="white" className="shrink-0">
-            {button.label}
+            {t(button.labelKey)}
           </Button>
         )}
       </Container>

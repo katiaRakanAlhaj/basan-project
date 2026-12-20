@@ -1,3 +1,41 @@
 {
-  "welcome": "Welcome"
+  "welcome": "Welcome",
+
+  "nav": {
+    "home": "Home",
+    "marketEntry": "Market Entry",
+    "legalPartner": "Legal Partner",
+    "ourCompanies": "Our Companies",
+    "sectors": "Sectors",
+    "about": "About",
+    "insights": "Insights",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+
+  "buttons": {
+    "enterSaudiMarket": "Enter the Saudi Market",
+    "startSaudiJourney": "Start Your Saudi Journey",
+    "exploreOurCompanies": "Explore Our Companies",
+    "marketEntryServices": "Market Entry Services",
+    "howWeGrowYourBusiness": "How We Grow Your Business",
+    "ourCompanies": "Our Companies",
+    "seeFullPathway": "See the Full Pathway",
+    "meetOurLegalPartner": "Meet Our Legal Partner",
+    "viewAllCompanies": "View All Companies",
+    "talkToOurTeam": "Talk to Our Team",
+    "bookIntroductoryCall": "Book an Introductory Call",
+    "learnMore": "Learn More",
+    "accept": "Accept"
+  },
+
+  "common": {
+    "toConfirm": "[To Confirm]",
+    "loadError": "Something went wrong. Please try again."
+  },
+
+  "cookie": {
+    "text": "We use cookies to improve your experience on our website. By continuing, you agree to our use of cookies."
+  }
 }

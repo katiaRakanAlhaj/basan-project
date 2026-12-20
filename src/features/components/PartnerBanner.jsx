@@ -13,7 +13,7 @@ const PartnerBanner = ({ data }) => {
         ) : (
           <div className="flex shrink-0 flex-col items-center gap-1 rounded border border-dashed border-teal/50 px-8 py-1.5">
             <span className="text-[0.75rem] font-semibold uppercase text-teal">{logoLabel}</span>
-            <ToConfirm className="!text-[0.65rem] uppercase">[To Confirm]</ToConfirm>
+            <ToConfirm className="!text-[0.65rem] uppercase" />
           </div>
         )}
         <p className="max-w-[44rem] text-[0.95rem] leading-relaxed text-navy">{text}</p>

@@ -1,4 +1,5 @@
 import useFetchHome from "../features/hook/useFetchHome";
+import { PageLoader, PageError } from "../components/ui/PageState";
 import HeroSection from "../features/components/HeroSection";
 import PartnerBanner from "../features/components/PartnerBanner";
 import Features from "../features/components/Features";
@@ -11,17 +12,8 @@ import CtaSection from "../features/components/CtaSection";
 const Home = () => {
   const { data, isLoading, isError } = useFetchHome();
 
-  if (isLoading) {
-    return (
-      <div className="flex min-h-[60vh] items-center justify-center">
-        <span className="size-10 animate-spin rounded-full border-4 border-line border-t-teal" />
-      </div>
-    );
-  }
-
-  if (isError || !data) {
-    return <p className="py-32 text-center text-ink">Something went wrong. Please try again.</p>;
-  }
+  if (isLoading) return <PageLoader />;
+  if (isError || !data) return <PageError />;
 
   return (
     <div>
@@ -32,7 +24,7 @@ const Home = () => {
       <LegalCertainty data={data.legalPartner} />
       <OurCompanies data={data.companies} />
       <WhySaudi data={data.whySaudi} />
-      <CtaSection data={data.cta} />
+      <CtaSection data={data.cta} button={{ labelKey: "buttons.talkToOurTeam", to: "contact" }} />
     </div>
   );
 };

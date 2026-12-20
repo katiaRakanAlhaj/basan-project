@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import Container from "../../components/ui/Container";
 import Button from "../../components/ui/Button";
 
@@ -39,9 +40,16 @@ const HeroImage = ({ image, imageAlt, imageCaption = [] }) => (
   </div>
 );
 
+// Buttons are fixed in the frontend (not from the backend). Labels: locale/*.json
+const BUTTONS = [
+  { id: 1, labelKey: "buttons.startSaudiJourney", to: "market-entry", variant: "primary" },
+  { id: 2, labelKey: "buttons.exploreOurCompanies", to: "our-companies", variant: "outline" },
+];
+
 const HeroSection = ({ data }) => {
+  const { t } = useTranslation();
   if (!data) return null;
-  const { eyebrow = [], title, description, buttons = [] } = data;
+  const { eyebrow = [], title, description } = data;
 
   return (
     <section className="py-16 lg:py-24">
@@ -55,9 +63,9 @@ const HeroSection = ({ data }) => {
           </h1>
           <p className="mt-7 max-w-[36rem] text-[1.15rem] leading-[1.7] text-ink">{description}</p>
           <div className="mt-9 flex flex-wrap gap-3">
-            {buttons.map((btn) => (
+            {BUTTONS.map((btn) => (
               <Button key={btn.id} to={btn.to} variant={btn.variant}>
-                {btn.label}
+                {t(btn.labelKey)}
               </Button>
             ))}
           </div>

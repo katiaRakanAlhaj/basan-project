@@ -5,8 +5,9 @@
    1. THEME (fonts + colors from the Basan design)
    ============================================================ */
 @theme {
-  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --font-sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* English font first; Arabic letters automatically use the Arabic font after it */
+  --font-serif: "Source Serif 4", "Noto Naskh Arabic", Georgia, serif;
+  --font-sans: "Source Sans 3", "Tajawal", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --color-navy: #0b233f;
   --color-navy-deep: #081526;
@@ -32,6 +33,24 @@ body {
   color: var(--color-navy);
   background: #fff;
   -webkit-font-smoothing: antialiased;
+}
+
+/* ============================================================
+   4. ARABIC (RTL) TYPOGRAPHY
+   ============================================================ */
+/* Arabic letters connect to each other: letter-spacing breaks them apart */
+html[dir="rtl"] * {
+  letter-spacing: 0 !important;
+}
+
+/* Arabic needs more room between lines than English */
+html[dir="rtl"] :is(h1, h2, h3, h4) {
+  line-height: 1.5 !important;
+}
+
+html[dir="rtl"] p,
+html[dir="rtl"] li {
+  line-height: 1.9;
 }
 
 /* ============================================================

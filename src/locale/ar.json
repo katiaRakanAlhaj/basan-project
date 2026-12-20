@@ -1,3 +1,41 @@
 {
-  "welcome": "مرحبا"
+  "welcome": "مرحبا",
+
+  "nav": {
+    "home": "الرئيسية",
+    "marketEntry": "دخول السوق",
+    "legalPartner": "الشريك القانوني",
+    "ourCompanies": "شركاتنا",
+    "sectors": "القطاعات",
+    "about": "من نحن",
+    "insights": "رؤى",
+    "contact": "تواصل معنا",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة"
+  },
+
+  "buttons": {
+    "enterSaudiMarket": "ادخل السوق السعودي",
+    "startSaudiJourney": "ابدأ رحلتك في السعودية",
+    "exploreOurCompanies": "استكشف شركاتنا",
+    "marketEntryServices": "خدمات دخول السوق",
+    "howWeGrowYourBusiness": "كيف ننمّي أعمالك",
+    "ourCompanies": "شركاتنا",
+    "seeFullPathway": "اطّلع على المسار كاملاً",
+    "meetOurLegalPartner": "تعرّف على شريكنا القانوني",
+    "viewAllCompanies": "عرض جميع الشركات",
+    "talkToOurTeam": "تحدّث مع فريقنا",
+    "bookIntroductoryCall": "احجز مكالمة تعريفية",
+    "learnMore": "اعرف المزيد",
+    "accept": "موافق"
+  },
+
+  "common": {
+    "toConfirm": "[بانتظار التأكيد]",
+    "loadError": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
+  },
+
+  "cookie": {
+    "text": "نستخدم ملفات تعريف الارتباط لتحسين تجربتك على موقعنا. باستمرارك في التصفح، فإنك توافق على استخدامنا لها."
+  }
 }

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 import { FiMenu, FiX } from "react-icons/fi";
 import Container from "../ui/Container";
 import Button from "../ui/Button";
@@ -7,6 +8,7 @@ import Logo from "./Logo";
 import { navData } from "./data/layoutData";
 
 const NavbarMobile = () => {
+  const { t } = useTranslation();
   const [open, setOpen] = useState(false);
   const { links, cta } = navData;
   const close = () => setOpen(false);
@@ -17,7 +19,7 @@ const NavbarMobile = () => {
         <Logo />
         <button
           type="button"
-          aria-label={open ? "Close menu" : "Open menu"}
+          aria-label={open ? t("nav.closeMenu") : t("nav.openMenu")}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
           className="p-2 text-2xl text-navy"
@@ -40,14 +42,14 @@ const NavbarMobile = () => {
                       `block py-3 text-[1.05rem] ${isActive ? "font-semibold text-teal" : "text-navy"}`
                     }
                   >
-                    {link.label}
+                    {t(link.labelKey)}
                   </LangLink>
                 </li>
               ))}
             </ul>
             <div className="mt-4" onClick={close}>
               <Button to={cta.to} className="w-full">
-                {cta.label}
+                {t(cta.labelKey)}
               </Button>
             </div>
           </Container>
