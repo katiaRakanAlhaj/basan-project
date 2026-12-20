@@ -1,7 +1,7 @@
 import useFetchMarketEntry from "../features/marketEntry/hook/useFetchMarketEntry";
 import PageHeader from "../components/ui/PageHeader";
 import { PageLoader, PageError } from "../components/ui/PageState";
-import MarketEntryIntro from "../features/marketEntry/components/MarketEntryIntro";
+import IntroText from "../components/ui/IntroText";
 import ServicesGrid from "../features/marketEntry/components/ServicesGrid";
 import LegalWork from "../features/marketEntry/components/LegalWork";
 import Pathway from "../features/marketEntry/components/Pathway";
@@ -18,7 +18,7 @@ const MarketEntry = () => {
   return (
     <div>
       <PageHeader data={data.header} />
-      <MarketEntryIntro data={data.intro} />
+      <IntroText data={data.intro} />
       <ServicesGrid data={data.services} />
       <LegalWork data={data.legalWork} />
       <Pathway data={data.pathway} />

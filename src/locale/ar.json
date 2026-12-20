@@ -27,6 +27,7 @@
     "talkToOurTeam": "تحدّث مع فريقنا",
     "bookIntroductoryCall": "احجز مكالمة تعريفية",
     "visitFirm": "زيارة موقع {{name}}",
+    "visitWebsite": "زيارة الموقع",
     "discussLegalSetup": "ناقش معنا الترتيبات القانونية لشركتك",
     "learnMore": "اعرف المزيد",
     "accept": "موافق"
@@ -34,6 +35,9 @@
 
   "common": {
     "toConfirm": "[بانتظار التأكيد]",
+    "all": "الكل",
+    "filterBySector": "تصفية حسب القطاع",
+    "logoPlaceholder": "مكان الشعار",
     "loadError": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
   },
 

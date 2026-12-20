@@ -27,6 +27,7 @@
     "talkToOurTeam": "Talk to Our Team",
     "bookIntroductoryCall": "Book an Introductory Call",
     "visitFirm": "Visit {{name}}",
+    "visitWebsite": "Visit Website",
     "discussLegalSetup": "Discuss Your Legal Setup With Us",
     "learnMore": "Learn More",
     "accept": "Accept"
@@ -34,6 +35,9 @@
 
   "common": {
     "toConfirm": "[To Confirm]",
+    "all": "All",
+    "filterBySector": "Filter by sector",
+    "logoPlaceholder": "Logo placeholder",
     "loadError": "Something went wrong. Please try again."
   },
 
