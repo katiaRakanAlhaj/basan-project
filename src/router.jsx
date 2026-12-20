@@ -15,6 +15,7 @@ import Sectors from "./pages/Sectors";
 import About from "./pages/About";
 import Insights from "./pages/Insights";
 import Contact from "./pages/Contact";
+import LegalPage from "./pages/LegalPage";
 
 const SUPPORTED_LANGS = ["en", "ar"];
 const DEFAULT_LANG = "ar";
@@ -96,6 +97,8 @@ export const router = createBrowserRouter([
           { path: "about", element: <About /> },
           { path: "insights", element: <Insights /> },
           { path: "contact", element: <Contact /> },
+          { path: "privacy-policy", element: <LegalPage slug="privacy-policy" /> },
+          { path: "terms-of-use", element: <LegalPage slug="terms-of-use" /> },
 
         //   { path: "*", element: <PageNotFound /> },
         ],

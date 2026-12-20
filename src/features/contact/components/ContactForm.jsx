@@ -112,7 +112,7 @@ const ContactForm = ({ enquiryTypes = [] }) => {
           <input type="checkbox" className="mt-1 size-4 shrink-0 accent-teal" {...fieldProps("consent")} />
           <span>
             {t("contact.consent")}{" "}
-            <LangLink to="about" className="font-semibold text-teal hover:underline">
+            <LangLink to="privacy-policy" className="font-semibold text-teal hover:underline">
               {t("contact.privacyPolicy")}
             </LangLink>
             .

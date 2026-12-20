@@ -82,5 +82,8 @@
       "phone": "الهاتف",
       "workingHours": "ساعات العمل:"
     }
+  },
+  "legal": {
+    "lastUpdated": "آخر تحديث:"
   }
 }

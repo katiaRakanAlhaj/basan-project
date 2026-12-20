@@ -70,8 +70,8 @@ export const footerData = {
   ],
   copyright: "© 2026 Basan Group. All rights reserved.",
   legal: [
-    { id: 1, label: "Privacy Policy", to: "about" },
-    { id: 2, label: "Terms of Use", to: "about" },
+    { id: 1, label: "Privacy Policy", to: "privacy-policy" },
+    { id: 2, label: "Terms of Use", to: "terms-of-use" },
     { id: 3, label: "Commercial registration", value: null },
   ],
   languages: [
