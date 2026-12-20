@@ -26,6 +26,8 @@
     "viewAllCompanies": "View All Companies",
     "talkToOurTeam": "Talk to Our Team",
     "bookIntroductoryCall": "Book an Introductory Call",
+    "visitFirm": "Visit {{name}}",
+    "discussLegalSetup": "Discuss Your Legal Setup With Us",
     "learnMore": "Learn More",
     "accept": "Accept"
   },
