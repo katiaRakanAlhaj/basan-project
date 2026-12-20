@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
-import Container from "../../components/ui/Container";
-import ArrowLink from "../../components/ui/ArrowLink";
+import Container from "../../../components/ui/Container";
+import ArrowLink from "../../../components/ui/ArrowLink";
 
 // Card links are fixed in the frontend, in the same order as the cards.
 const CARD_LINKS = [

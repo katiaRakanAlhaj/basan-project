@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
-import Container from "../../components/ui/Container";
-import Button from "../../components/ui/Button";
+import Container from "../../../components/ui/Container";
+import Button from "../../../components/ui/Button";
 
 // Decorative skyline shown while there is no hero image: [left %, width %, height %]
 const SKYLINE = [

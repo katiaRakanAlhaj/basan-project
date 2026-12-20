@@ -3,7 +3,7 @@
  * ------------------------------------------------------------
  * This is MOCK data with the same shape the backend should return
  * from the home endpoint. When the API is ready, only
- * `features/api/fecthHome.js` changes; the components stay the same.
+ * `features/home/api/fetchHome.js` changes; the components stay the same.
  *
  * Buttons and links are NOT here: they are fixed in the components
  * and translated in locale/en.json + locale/ar.json.

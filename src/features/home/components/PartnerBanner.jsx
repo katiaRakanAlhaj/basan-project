@@ -1,5 +1,5 @@
-import Container from "../../components/ui/Container";
-import ToConfirm from "../../components/ui/ToConfirm";
+import Container from "../../../components/ui/Container";
+import ToConfirm from "../../../components/ui/ToConfirm";
 
 const PartnerBanner = ({ data }) => {
   if (!data) return null;

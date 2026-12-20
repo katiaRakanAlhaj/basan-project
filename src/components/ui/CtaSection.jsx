@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
-import Container from "../../components/ui/Container";
-import Button from "../../components/ui/Button";
+import Container from "./Container";
+import Button from "./Button";
 
 /**
  * Dark call-to-action block, used on several pages.

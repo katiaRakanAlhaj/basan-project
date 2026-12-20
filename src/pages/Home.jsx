@@ -1,13 +1,13 @@
-import useFetchHome from "../features/hook/useFetchHome";
+import useFetchHome from "../features/home/hook/useFetchHome";
 import { PageLoader, PageError } from "../components/ui/PageState";
-import HeroSection from "../features/components/HeroSection";
-import PartnerBanner from "../features/components/PartnerBanner";
-import Features from "../features/components/Features";
-import ExpandMarket from "../features/components/ExpandMarket";
-import LegalCertainty from "../features/components/LegalCertainty";
-import OurCompanies from "../features/components/OurCompanies";
-import WhySaudi from "../features/components/WhySaudi";
-import CtaSection from "../features/components/CtaSection";
+import HeroSection from "../features/home/components/HeroSection";
+import PartnerBanner from "../features/home/components/PartnerBanner";
+import Features from "../features/home/components/Features";
+import ExpandMarket from "../features/home/components/ExpandMarket";
+import LegalCertainty from "../features/home/components/LegalCertainty";
+import OurCompanies from "../features/home/components/OurCompanies";
+import WhySaudi from "../features/home/components/WhySaudi";
+import CtaSection from "../components/ui/CtaSection";
 
 const Home = () => {
   const { data, isLoading, isError } = useFetchHome();

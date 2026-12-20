@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
-import Container from "../../components/ui/Container";
-import LangLink from "../../components/ui/LangLink";
+import Container from "../../../components/ui/Container";
+import LangLink from "../../../components/ui/LangLink";
 
 const CompanyCard = ({ name, sector, to }) => (
   <LangLink

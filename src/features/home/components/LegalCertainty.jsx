@@ -1,8 +1,8 @@
 import { useTranslation } from "react-i18next";
-import Container from "../../components/ui/Container";
-import ArrowLink from "../../components/ui/ArrowLink";
-import Button from "../../components/ui/Button";
-import ToConfirm from "../../components/ui/ToConfirm";
+import Container from "../../../components/ui/Container";
+import ArrowLink from "../../../components/ui/ArrowLink";
+import Button from "../../../components/ui/Button";
+import ToConfirm from "../../../components/ui/ToConfirm";
 
 const LawFirmCard = ({ logo, logoLabel, name }) => {
   const { t } = useTranslation();

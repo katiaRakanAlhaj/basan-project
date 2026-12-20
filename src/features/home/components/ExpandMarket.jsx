@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
-import Container from "../../components/ui/Container";
-import ArrowLink from "../../components/ui/ArrowLink";
+import Container from "../../../components/ui/Container";
+import ArrowLink from "../../../components/ui/ArrowLink";
 
 const Step = ({ number, title, description, highlighted, isLast }) => (
   <li>

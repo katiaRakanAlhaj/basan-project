@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useParams } from "react-router-dom";
-import { fetchHome } from "../api/fecthHome";
+import { fetchHome } from "../api/fetchHome";
 
 const useFetchHome = () => {
   const { lang } = useParams();
