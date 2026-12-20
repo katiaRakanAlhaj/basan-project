@@ -8,6 +8,13 @@ import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import Home from "./pages/Home";
 import Wrapper from "./components/wrapper/Wrapper";
+import MarketEntry from "./pages/MarketEntry";
+import LegalPartner from "./pages/LegalPartner";
+import OurCompanies from "./pages/OurCompanies";
+import Sectors from "./pages/Sectors";
+import About from "./pages/About";
+import Insights from "./pages/Insights";
+import Contact from "./pages/Contact";
 
 const SUPPORTED_LANGS = ["en", "ar"];
 const DEFAULT_LANG = "ar";
@@ -34,7 +41,6 @@ function applyLanguage(lang, i18n) {
   }
   html.lang = lang;
   html.dir = isArabic ? "rtl" : "ltr";
-  html.style.fontFamily = '"Montserrat", sans-serif';
   localStorage.setItem("language", lang);
 }
 
@@ -83,7 +89,13 @@ export const router = createBrowserRouter([
         element: <Wrapper />,
         children: [
           { index: true, element: <Home /> },
- 
+          { path: "market-entry", element: <MarketEntry /> },
+          { path: "legal-partner", element: <LegalPartner /> },
+          { path: "our-companies", element: <OurCompanies /> },
+          { path: "sectors", element: <Sectors /> },
+          { path: "about", element: <About /> },
+          { path: "insights", element: <Insights /> },
+          { path: "contact", element: <Contact /> },
 
         //   { path: "*", element: <PageNotFound /> },
         ],
