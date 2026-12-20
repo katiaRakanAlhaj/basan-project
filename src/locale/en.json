@@ -28,6 +28,7 @@
     "bookIntroductoryCall": "Book an Introductory Call",
     "visitFirm": "Visit {{name}}",
     "visitWebsite": "Visit Website",
+    "subscribe": "Subscribe",
     "discussLegalSetup": "Discuss Your Legal Setup With Us",
     "learnMore": "Learn More",
     "accept": "Accept"
@@ -38,8 +39,16 @@
     "all": "All",
     "company": "Company:",
     "filterBySector": "Filter by sector",
+    "filterByCategory": "Filter by category",
     "logoPlaceholder": "Logo placeholder",
     "loadError": "Something went wrong. Please try again."
+  },
+
+  "newsletter": {
+    "emailLabel": "Email address",
+    "invalidEmail": "Please enter a valid email address.",
+    "success": "Thank you for subscribing.",
+    "error": "Something went wrong. Please try again."
   },
 
   "cookie": {
