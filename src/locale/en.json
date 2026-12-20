@@ -1,6 +1,5 @@
 {
   "welcome": "Welcome",
-
   "nav": {
     "home": "Home",
     "marketEntry": "Market Entry",
@@ -13,7 +12,6 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
   },
-
   "buttons": {
     "enterSaudiMarket": "Enter the Saudi Market",
     "startSaudiJourney": "Start Your Saudi Journey",
@@ -31,9 +29,9 @@
     "subscribe": "Subscribe",
     "discussLegalSetup": "Discuss Your Legal Setup With Us",
     "learnMore": "Learn More",
-    "accept": "Accept"
+    "accept": "Accept",
+    "sendMessage": "Send Message"
   },
-
   "common": {
     "toConfirm": "[To Confirm]",
     "all": "All",
@@ -43,15 +41,46 @@
     "logoPlaceholder": "Logo placeholder",
     "loadError": "Something went wrong. Please try again."
   },
-
   "newsletter": {
     "emailLabel": "Email address",
     "invalidEmail": "Please enter a valid email address.",
     "success": "Thank you for subscribing.",
     "error": "Something went wrong. Please try again."
   },
-
   "cookie": {
     "text": "We use cookies to improve your experience on our website. By continuing, you agree to our use of cookies."
+  },
+  "contact": {
+    "fields": {
+      "fullName": "Full Name",
+      "company": "Company",
+      "jobTitle": "Job Title",
+      "email": "Email",
+      "phone": "Phone",
+      "country": "Country of Headquarters",
+      "enquiryType": "Enquiry Type",
+      "message": "Message"
+    },
+    "errors": {
+      "fullName": "Please enter your full name.",
+      "company": "Please enter your company name.",
+      "email": "Please enter a valid email address.",
+      "phone": "Please enter a valid phone number.",
+      "country": "Please select a country.",
+      "enquiryType": "Please select an enquiry type.",
+      "message": "Please write a message (at least 10 characters).",
+      "consent": "Please agree to the processing of your information."
+    },
+    "consent": "I agree to Basan Group processing my information to respond to my enquiry, in line with the",
+    "privacyPolicy": "Privacy Policy",
+    "sending": "Sending...",
+    "success": "Thank you. Your message has been sent, and our team will get back to you soon.",
+    "error": "Something went wrong. Please try again.",
+    "info": {
+      "streetAddress": "Street address",
+      "email": "Email",
+      "phone": "Phone",
+      "workingHours": "Working hours:"
+    }
   }
 }
