@@ -5,12 +5,12 @@ import BulletList from "../../../components/ui/BulletList";
 import ToConfirm from "../../../components/ui/ToConfirm";
 
 const LegalCard = ({ logo, logoLabel, title }) => (
-  <div className="min-h-[18rem] rounded-2xl bg-navy p-8 text-white">
+  <div className="h-[22rem] rounded-2xl bg-navy p-8 text-white">
     {logo ? (
       <img src={logo} alt={logoLabel} className="h-8 w-auto" />
     ) : (
       <div className="flex items-center gap-2">
-        <span className="text-[0.75rem] font-semibold uppercase tracking-[0.2em] text-white/80">
+        <span className="text-[1rem] font-semibold uppercase tracking-[0.2em] text-white/80">
           {logoLabel}
         </span>
         <ToConfirm className="uppercase tracking-[0.15em] !text-[0.65rem]" />

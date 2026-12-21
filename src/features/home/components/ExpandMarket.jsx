@@ -14,7 +14,7 @@ const Step = ({ number, title, description, highlighted, isLast }) => (
       </span>
       {!isLast && <span className="hidden h-px flex-1 bg-line lg:block" />}
     </div>
-    <h3 className="mt-5 font-serif text-[1.45rem] text-navy">{title}</h3>
+    <h3 className="mt-5 font-serif font-bold text-[1.45rem] text-navy">{title}</h3>
     <p className="mt-2 max-w-[13rem] text-[0.92rem] leading-[1.6] text-ink">{description}</p>
   </li>
 );
@@ -27,7 +27,7 @@ const ExpandMarket = ({ data }) => {
   return (
     <section className="bg-surface py-16 lg:py-24">
       <Container>
-        <h2 className="max-w-[40rem] font-serif text-[2.2rem] leading-[1.15] text-navy lg:text-[2.75rem]">
+        <h2 className="max-w-[40rem] font-bold font-serif  text-[1.8rem] leading-[1.15] text-navy lg:text-[2.75rem]">
           {title}
         </h2>
         <div className="mt-4 max-w-[49rem] space-y-4">

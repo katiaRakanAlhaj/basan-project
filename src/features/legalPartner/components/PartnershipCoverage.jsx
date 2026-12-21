@@ -24,7 +24,7 @@ const FirmWebsite = ({ name, website }) => {
       href={website}
       target="_blank"
       rel="noreferrer"
-      className="inline-flex flex-wrap items-center gap-2 text-[1.1rem] font-semibold text-teal hover:underline"
+      className="inline-flex flex-wrap items-center gap-2 text-[1.2rem] font-semibold text-teal hover:underline"
     >
       {label} <span className="rtl:rotate-180">→</span> <span dir="ltr">{toDomain(website)}</span>
     </a>
@@ -40,7 +40,7 @@ const PartnershipCoverage = ({ data }) => {
     <section className="pb-14 pt-10 lg:pb-16">
       <Container>
         <div className="mx-auto max-w-[49rem]">
-          <h2 className="font-serif text-[2.2rem] leading-[1.15] text-navy">{title}</h2>
+          <h2 className="font-serif font-bold text-[1.8rem] lg:text-[2.2rem] leading-[1.15] text-navy">{title}</h2>
           <BulletList points={points} className="mt-5" />
 
           {firm && (

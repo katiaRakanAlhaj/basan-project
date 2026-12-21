@@ -37,7 +37,7 @@ const NewsletterBox = ({ data }) => {
 
   return (
     <div className="max-w-[40rem] rounded-xl border border-line p-6">
-      <p className="text-[1.1rem] text-navy">{data.text}</p>
+      <p className="text-[1.2rem] text-navy">{data.text}</p>
 
       <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-5">
         <div className="flex flex-col gap-3 sm:flex-row">

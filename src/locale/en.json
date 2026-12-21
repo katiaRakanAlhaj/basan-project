@@ -39,6 +39,7 @@
     "filterBySector": "Filter by sector",
     "filterByCategory": "Filter by category",
     "logoPlaceholder": "Logo placeholder",
+    "photoPlaceholder": "Photo placeholder",
     "loadError": "Something went wrong. Please try again."
   },
   "newsletter": {

@@ -7,7 +7,7 @@ const IntroText = ({ data, className = "py-14 lg:py-16" }) => {
   return (
     <section className={className}>
       <Container>
-        <p className="mx-auto max-w-[49rem] text-[1.2rem] leading-[1.7] text-navy">{data.text}</p>
+        <p className="mx-auto container3 text-[1.2rem] leading-[1.7] text-navy">{data.text}</p>
       </Container>
     </section>
   );

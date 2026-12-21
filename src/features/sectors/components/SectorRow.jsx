@@ -7,7 +7,7 @@ const SectorRow = ({ name, description, company }) => {
 
   return (
     <li className="grid gap-4 border-b border-line py-10 md:grid-cols-[0.34fr_0.66fr] md:gap-8">
-      <h2 className="font-serif text-[2rem] leading-[1.2] text-navy">{name}</h2>
+      <h2 className="font-serif font-bold text-[1.5rem] lg:text-[2rem] leading-[1.2] text-navy">{name}</h2>
       <div>
         <p className="text-[1.1rem] leading-[1.7] text-ink">{description}</p>
         {company && (

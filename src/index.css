@@ -44,8 +44,11 @@ html[lang="ar"] {
   --font-sans: "Tajawal", sans-serif;
 }
 
-html[lang="ar"] :is(h1, h2, h3, h4) {
-  font-weight: 500;
+/* In the base layer so utility classes (font-normal, font-bold...) can override it */
+@layer base {
+  html[lang="ar"] :is(h1, h2, h3, h4) {
+    font-weight: 500;
+  }
 }
 
 /* Arabic letters connect to each other: letter-spacing breaks them apart */
@@ -72,7 +75,26 @@ html[dir="rtl"] li {
     font-size: 14px;
   }
 }
-
+.container1 {
+    max-width: 80%;
+}
+.container2 {
+    max-width: 70%;
+}
+.container3{
+  max-width: 65%;
+}
+.container4{
+  max-width: 93%;
+}
+/* Mobile: container1, container2 and container3 take the width of container4 */
+@media only screen and (max-width: 769px) {
+  .container1,
+  .container2,
+  .container3 {
+    max-width: 90%;
+  }
+}
 @media only screen and (min-width: 401px) and (max-width: 769px) {
   html {
     font-size: 16px;

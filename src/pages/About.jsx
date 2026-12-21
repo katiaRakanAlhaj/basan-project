@@ -4,6 +4,7 @@ import { PageLoader, PageError } from "../components/ui/PageState";
 import AboutContent from "../features/about/components/AboutContent";
 import AboutBlock from "../features/about/components/AboutBlock";
 import ValuesList from "../features/about/components/ValuesList";
+import ScrollToTop from "../components/scrollToTop/ScrollToTop";
 
 const About = () => {
   const { data, isLoading, isError } = useFetchAbout();
@@ -13,6 +14,7 @@ const About = () => {
 
   return (
     <div>
+      <ScrollToTop />
       <PageHeader data={data.header} />
       <AboutContent>
         <AboutBlock data={data.story} />

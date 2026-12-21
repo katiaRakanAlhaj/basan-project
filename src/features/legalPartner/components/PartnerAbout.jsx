@@ -7,9 +7,9 @@ const PartnerAbout = ({ data }) => {
   return (
     <section className="pt-14 lg:pt-16">
       <Container>
-        <div className="mx-auto max-w-[49rem] space-y-4">
+        <div className="mx-auto container3 space-y-4">
           {paragraphs.map((p, i) => (
-            <p key={i} className="text-[1.15rem] leading-[1.7] text-navy">
+            <p key={i} className="text-[1.2rem] leading-[1.7] text-navy">
               {p}
             </p>
           ))}

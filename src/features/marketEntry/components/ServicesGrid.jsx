@@ -4,7 +4,7 @@ import BulletList from "../../../components/ui/BulletList";
 const ServiceCard = ({ number, title, description, points }) => (
   <div className="rounded-xl border border-line bg-white p-6 lg:p-7">
     <span className="text-[0.85rem] font-semibold text-teal">{number}</span>
-    <h3 className="mt-2 font-serif text-[1.75rem] leading-[1.25] text-navy">{title}</h3>
+    <h3 className="mt-2 font-bold font-serif text-[1.5rem] lg:text-[1.75rem] leading-[1.25] text-navy">{title}</h3>
     <p className="mt-3 text-[1.05rem] leading-[1.7] text-ink">{description}</p>
     <BulletList points={points} className="mt-5" />
   </div>

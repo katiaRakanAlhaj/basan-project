@@ -8,6 +8,7 @@ import Pathway from "../features/marketEntry/components/Pathway";
 import PartnershipModels from "../features/marketEntry/components/PartnershipModels";
 import TrustedBy from "../features/marketEntry/components/TrustedBy";
 import CtaSection from "../components/ui/CtaSection"; // shared with Home
+import ScrollToTop from "../components/scrollToTop/ScrollToTop";
 
 const MarketEntry = () => {
   const { data, isLoading, isError } = useFetchMarketEntry();
@@ -17,6 +18,7 @@ const MarketEntry = () => {
 
   return (
     <div>
+      <ScrollToTop />
       <PageHeader data={data.header} />
       <IntroText data={data.intro} />
       <ServicesGrid data={data.services} />
@@ -24,7 +26,10 @@ const MarketEntry = () => {
       <Pathway data={data.pathway} />
       <PartnershipModels data={data.partnershipModels} />
       <TrustedBy data={data.trustedBy} />
-      <CtaSection data={data.cta} button={{ labelKey: "buttons.bookIntroductoryCall", to: "contact" }} />
+      <CtaSection
+        data={data.cta}
+        button={{ labelKey: "buttons.bookIntroductoryCall", to: "contact" }}
+      />
     </div>
   );
 };

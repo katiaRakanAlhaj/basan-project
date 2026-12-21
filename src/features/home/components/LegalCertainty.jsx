@@ -19,7 +19,7 @@ const LawFirmCard = ({ logo, logoLabel, name }) => {
           <ToConfirm className="uppercase tracking-[0.15em] !text-[0.65rem]" />
         </div>
       )}
-      <h3 className="mt-4 font-serif text-[2rem] leading-[1.2]">{name}</h3>
+      <h3 className="mt-4 font-serif text-[1.5rem] leading-[1.2]">{name}</h3>
       <div className="mt-7">
         <ArrowLink to="legal-partner" className="text-white">
           {t("buttons.meetOurLegalPartner")}
@@ -39,7 +39,7 @@ const LegalCertainty = ({ data }) => {
       <Container className="grid items-center gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:gap-8">
         {card && <LawFirmCard {...card} />}
         <div>
-          <h2 className="font-serif text-[2.2rem] leading-[1.15] text-navy lg:text-[2.75rem]">{title}</h2>
+          <h2 className="font-serif text-[1.8rem] leading-[1.15] text-navy lg:text-[2.75rem]">{title}</h2>
           <p className="mt-4 text-[1.15rem] leading-[1.7] text-ink">{description}</p>
           <Button to="legal-partner" variant="outline" size="sm" className="mt-7">
             {t("buttons.meetOurLegalPartner")}

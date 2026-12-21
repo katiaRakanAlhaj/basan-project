@@ -7,7 +7,7 @@ import ToConfirm from "./ToConfirm";
 const BulletList = ({ points = [], className = "" }) => (
   <ul className={`list-disc space-y-2 ps-5 marker:text-navy ${className}`}>
     {points.map((point) => (
-      <li key={point.id} className="text-[0.95rem] leading-[1.6] text-navy">
+      <li key={point.id} className="text-[1.1rem] leading-[1.6] text-navy">
         {point.text}
         {point.toConfirm && <ToConfirm className="ms-1.5" />}
       </li>

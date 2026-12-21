@@ -55,10 +55,10 @@ const HeroSection = ({ data }) => {
     <section className="py-16 lg:py-24">
       <Container className="grid items-center gap-12 lg:grid-cols-2 lg:gap-12">
         <div>
-          <p className="mb-4 text-[0.75rem] font-bold uppercase tracking-[0.25em] text-teal">
+          <p className="mb-4 text-[0.8rem] font-bold uppercase tracking-[0.25em] text-teal">
             {eyebrow.join(" · ")}
           </p>
-          <h1 className="font-serif text-[2.6rem] leading-[1.1] text-navy lg:text-[3.5rem]">
+          <h1 className="font-serif text-[2rem] leading-[1.1] text-navy lg:text-[3.5rem] font-bold">
             {title}
           </h1>
           <p className="mt-7 max-w-[36rem] text-[1.15rem] leading-[1.7] text-ink">{description}</p>

@@ -23,7 +23,7 @@ const PageHeader = ({ data }) => {
             </div>
           )
         )}
-        <h1 className="font-serif text-[2.6rem] leading-[1.1] text-navy lg:text-[3.5rem]">{title}</h1>
+        <h1 className="font-serif text-[2rem] leading-[1.1] text-navy lg:text-[3.5rem] font-bold">{title}</h1>
         {subtitle && <p className="mt-5 max-w-[43rem] text-[1.15rem] leading-[1.7] text-ink">{subtitle}</p>}
       </Container>
     </section>

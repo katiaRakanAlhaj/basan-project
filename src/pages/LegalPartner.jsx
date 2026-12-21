@@ -3,6 +3,7 @@ import PageHeader from "../components/ui/PageHeader";
 import { PageLoader, PageError } from "../components/ui/PageState";
 import PartnerAbout from "../features/legalPartner/components/PartnerAbout";
 import PartnershipCoverage from "../features/legalPartner/components/PartnershipCoverage";
+import ScrollToTop from "../components/scrollToTop/ScrollToTop";
 
 const LegalPartner = () => {
   const { data, isLoading, isError } = useFetchLegalPartner();
@@ -12,6 +13,7 @@ const LegalPartner = () => {
 
   return (
     <div>
+      <ScrollToTop />
       <PageHeader data={data.header} />
       <PartnerAbout data={data.about} />
       <PartnershipCoverage data={data.coverage} />

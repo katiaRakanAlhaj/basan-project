@@ -39,6 +39,7 @@
     "filterBySector": "تصفية حسب القطاع",
     "filterByCategory": "تصفية حسب التصنيف",
     "logoPlaceholder": "مكان الشعار",
+    "photoPlaceholder": "مكان الصورة",
     "loadError": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
   },
   "newsletter": {

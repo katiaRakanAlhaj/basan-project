@@ -4,7 +4,7 @@ import Container from "../../../components/ui/Container";
 const AboutContent = ({ children }) => (
   <section className="py-14 lg:py-16">
     <Container>
-      <div className="mx-auto max-w-[49rem] space-y-12">{children}</div>
+      <div className="mx-auto container2 space-y-12">{children}</div>
     </Container>
   </section>
 );

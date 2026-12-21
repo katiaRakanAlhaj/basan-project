@@ -60,7 +60,7 @@ export const footerData = {
       title: "Connect",
       links: [
         { id: 1, label: "About", to: "about" },
-        { id: 2, label: "Leadership", to: "about" },
+        { id: 2, label: "Leadership", to: "leadership" },
         { id: 3, label: "Insights", to: "insights" },
         { id: 4, label: "Contact Us", to: "contact" },
         { id: 5, label: "LinkedIn", href: null, external: true },

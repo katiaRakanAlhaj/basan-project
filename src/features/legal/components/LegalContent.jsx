@@ -23,8 +23,8 @@ const LegalContent = ({ title, updatedAt, sections }) => {
   return (
     <section className="py-16 lg:py-20">
       <Container>
-        <div className="mx-auto max-w-[49rem]">
-          <h1 className="font-serif text-[2.4rem] leading-[1.15] text-navy lg:text-[2.9rem]">{title}</h1>
+        <div className="mx-auto container3">
+          <h1 className="font-serif text-[2.4rem] leading-[1.15] font-bold text-navy lg:text-[2.9rem]">{title}</h1>
 
           {updatedAt && (
             <p className="mt-3 text-[0.92rem] text-ink">

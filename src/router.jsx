@@ -13,6 +13,7 @@ import LegalPartner from "./pages/LegalPartner";
 import OurCompanies from "./pages/OurCompanies";
 import Sectors from "./pages/Sectors";
 import About from "./pages/About";
+import Leadership from "./pages/Leadership";
 import Insights from "./pages/Insights";
 import Contact from "./pages/Contact";
 import LegalPage from "./pages/LegalPage";
@@ -95,6 +96,7 @@ export const router = createBrowserRouter([
           { path: "our-companies", element: <OurCompanies /> },
           { path: "sectors", element: <Sectors /> },
           { path: "about", element: <About /> },
+          { path: "leadership", element: <Leadership /> },
           { path: "insights", element: <Insights /> },
           { path: "contact", element: <Contact /> },
           { path: "privacy-policy", element: <LegalPage slug="privacy-policy" /> },

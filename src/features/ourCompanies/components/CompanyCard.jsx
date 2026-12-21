@@ -55,7 +55,7 @@ const CompanyCard = ({ name, nameAr, sectorLabel, tagline, description, logo, we
   <article className="flex flex-col rounded-xl border border-line bg-white p-6">
     <CompanyLogo logo={logo} name={name} />
 
-    <h3 className="mt-5 flex flex-wrap items-baseline gap-x-2 font-serif text-[2rem] leading-[1.2] text-navy">
+    <h3 className="mt-5 font-bold flex flex-wrap items-baseline gap-x-2 font-serif text-[1.5rem] lg:text-[2rem] leading-[1.2] text-navy">
       {name}
       {nameAr && (
         <span lang="ar" dir="rtl" className="text-[1.3rem] text-ink">
